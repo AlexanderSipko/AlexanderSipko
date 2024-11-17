@@ -2,6 +2,7 @@
 
 # My project
 
++ [0. Next.js Dashboard](https://next-dashboard-eight-khaki.vercel.app/dashboard) // 
 + [1. Movies - React](https://alexandersipko.github.io/movie/) // (проект по выводу фильмов согласно запроса ) </br>
 + [2. Other function - clear_js](https://alexandersipko.github.io/avsipko.github.io/) // (Разные JS функции на одной страничке html (без библиотек) ) </br>
 + [3. Emoji - React](https://meme-emoji.netlify.app) // (формирование эмодзи с надписью текста)</br>
