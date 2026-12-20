@@ -6,7 +6,7 @@
 
 Собираю тренировки и показатели здоровья из Garmin на одном экране. Можно выбрать период и отправить сводку тренеру на базе GigaChat, чтобы разобрать свои тренировки.
 
-[Код и инструкция по запуску →](https://github.com/AlexanderSipko/garmin-running-dashboard)
+[Открыть демо ↗](https://running-dashboard-sandy.vercel.app/) · [Код и инструкция по запуску →](https://github.com/AlexanderSipko/garmin-running-dashboard)
 
 ## Ещё два проекта
 
